@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amyra Biryani House 2</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Custom Theme -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#8B0000",
+            secondary: "#F97316",
+            dark: "#1F2937"
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- INLINE CUSTOM CSS (MENU) -->
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .menu-btn {
+      width: 100%;
+      background: #111827;
+      color: white;
+      padding: 14px;
+      font-size: 18px;
+      text-align: left;
+      border-radius: 6px;
+      margin-bottom: 6px;
+    }
+
+    .menu-content {
+      display: none;
+      background: white;
+      padding: 16px;
+      border-radius: 6px;
+      margin-bottom: 16px;
+    }
+
+    .menu-content p {
+      padding: 6px 0;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- ================= HEADER ================= -->
+  <header class="bg-primary text-white">
+    <div class="max-w-7xl mx-auto flex items-center justify-between p-4">
+      <div class="flex items-center space-x-3">
+        <img src="assets/images/abhlogo.jpg" class="w-12 h-12 object-contain">
+        <span class="text-2xl font-bold">Amyra Biryani House</span>
+      </div>
+
+      <nav class="hidden md:flex space-x-6">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#location">Location</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section class="relative">
+    <img src="assets/images/hero-biryani.jpg" class="w-full h-[70vh] object-cover">
+    <div class="absolute inset-0 bg-black/60 flex items-center">
+      <div class="max-w-7xl mx-auto px-4 text-white">
+        <h2 class="text-4xl md:text-6xl font-bold mb-4">
+          Authentic Biryani, Charcoal Shawarma & Fast Food
+        </h2>
+        <p class="text-lg mb-6">Taste the tradition, feel the flavor.</p>
+        <a href="#menu" class="bg-secondary px-6 py-3 rounded-lg font-semibold">
+          View Menu
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOUNDERS ================= -->
+  <section id="about" class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-10">Our Founders</h2>
+
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div class="flex justify-center">
+          <img src="assets/images/owner-1.jpg.jpeg"
+               class="w-72 h-72 md:w-96 md:h-96 rounded-2xl object-cover shadow-lg">
+        </div>
+
+        <div>
+          <h3 class="text-2xl mb-4">
+            <strong>Saikh Ebrar</strong> & <strong>Mohammad Zafree</strong>
+          </h3>
+          <p class="text-gray-600 leading-relaxed">
+            <!-- WRITE YOUR JOURNEY STORY HERE -->
+            We started our journey with a passion for authentic taste, quality food.
+            ❤️ More Than Food, It’s a Feeling
+
+For us, food is not just about taste — it’s about emotion. It’s about the comfort of familiar spices, the happiness of a family dining together, and the satisfaction of a meal that reminds you of home. Every dish we serve carries tradition, patience, and the promise that quality will never be compromised. When you sit at our table, you are not a customer — you are our guest.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MENU ================= -->
+ <section id="menu" class="py-16 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-10">Our Menu</h2>
+
+    <div class="space-y-4">
+
+      <!-- Roti -->
+      <button onclick="toggleMenu('roti')" class="menu-btn">Roti</button>
+      <div id="roti" class="menu-content">
+        <p>Lachha Poratha – ₹20</p>
+        <p>Butter Nan – ₹25</p>
+        <p>Plain Naan – ₹20</p>
+        <p>Tandoori Roti – ₹15</p>
+        <p>Butter Roti – ₹20</p>
+        <p>Culcha – ₹25</p>
+        <p>Butter Culcha – ₹30</p>
+      </div>
+
+      <!-- Noodles -->
+      <button onclick="toggleMenu('noodles')" class="menu-btn">Noodles</button>
+      <div id="noodles" class="menu-content">
+        <p>Egg Noodles – ₹50 / ₹100</p>
+        <p>Egg Chicken Noodles – ₹70 / ₹140</p>
+        <p>Double Egg Chicken Noodles – ₹80 / ₹160</p>
+        <p>Schezwan Noodles – ₹80 / ₹160</p>
+        <p>Masala Noodles – ₹90 / ₹180</p>
+        <p>Mix Noodles – ₹100 / ₹200</p>
+      </div>
+
+      <!-- Fried Rice -->
+      <button onclick="toggleMenu('friedrice')" class="menu-btn">Fried Rice</button>
+      <div id="friedrice" class="menu-content">
+        <p>Egg Fried Rice – ₹100</p>
+        <p>Egg Chicken Rice – ₹120</p>
+        <p>Mix Fried Rice – ₹150</p>
+        <p>Chilly Chicken Fried Rice – ₹150</p>
+        <p>Schezwan Fried Rice – ₹140</p>
+      </div>
+
+      <!-- Biryani -->
+      <button onclick="toggleMenu('biryani')" class="menu-btn">Biryani</button>
+      <div id="biryani" class="menu-content">
+        <p>Hyderabadi Biryani – ₹140</p>
+        <p>Chilly Chicken Biryani – ₹140</p>
+        <p>Pakoda Biryani – ₹130</p>
+        <p>Egg Biryani – ₹100</p>
+        <p>Tandoori Biryani – ₹180</p>
+        <p>Tikka Biryani – ₹160</p>
+      </div>
+
+      <!-- Tandoor -->
+      <button onclick="toggleMenu('tandoor')" class="menu-btn">Tandoor</button>
+      <div id="tandoor" class="menu-content">
+        <p>Tandoori Chicken – ₹180 / ₹360</p>
+        <p>Kalmi Kabab – ₹140 / ₹280</p>
+        <p>Tandoori Tikka – ₹149</p>
+        <p>Hariyani Kabab – ₹149</p>
+        <p>Malai Tikka – ₹149</p>
+        <p>Afgani Kabab – ₹149</p>
+        <p>Tandoori Wings – ₹149</p>
+        <p>Pahadi Kabab – ₹149</p>
+        <p>Amyra (Spl) Kabab – ₹200</p>
+      </div>
+
+      <!-- Rolls -->
+      <button onclick="toggleMenu('rolls')" class="menu-btn">Rolls</button>
+      <div id="rolls" class="menu-content">
+        <p>Single Egg Chicken Roll – ₹70</p>
+        <p>Double Egg Chicken Roll – ₹80</p>
+        <p>Egg Roll – ₹50</p>
+        <p>D. Egg Chicken Roll – ₹110</p>
+        <p>Tikka Roll – ₹120</p>
+        <p>Chilly Chicken Roll – ₹110</p>
+        <p>Crispy Chicken Roll – ₹120</p>
+      </div>
+
+      <!-- Non Veg Starter -->
+      <button onclick="toggleMenu('starter')" class="menu-btn">Non-Veg Starter</button>
+      <div id="starter" class="menu-content">
+        <p>Chicken Lollipop – ₹130</p>
+        <p>Chilly Chicken – ₹90 / ₹150</p>
+        <p>Chicken Manchurian – ₹90 / ₹150</p>
+        <p>Chicken 65 – ₹149</p>
+        <p>Dragon Chicken – ₹149</p>
+        <p>Chilly Prawn – ₹210</p>
+        <p>Chilly Fish – ₹180</p>
+        <p>Garlic Chicken – ₹149</p>
+        <p>Chicken 99 – ₹169</p>
+        <p>Chicken Masastick – ₹169</p>
+        <p>Ginger Chicken – ₹169</p>
+        <p>Sizzler Chicken – ₹169</p>
+      </div>
+
+      <!-- Indian Bahar -->
+      <button onclick="toggleMenu('indian')" class="menu-btn">Indian Bahar</button>
+      <div id="indian" class="menu-content">
+        <p>Amyra Biryani House Spl Chicken – ₹210</p>
+        <p>Chicken Masala – ₹130</p>
+        <p>Chicken Kasa – ₹130</p>
+        <p>Butter Chicken – ₹149</p>
+        <p>Chicken Tikka Masala – ₹149</p>
+        <p>Kadai Chicken – ₹149</p>
+        <p>Chicken Lababdar – ₹149</p>
+        <p>Moglai Chicken – ₹160</p>
+        <p>Chicken Dopiyaza – ₹160</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- ================= GALLERY ================= -->
+  <section id="gallery" class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-10">Gallery</h2>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <img src="assets/images/interior/interior-1.jpg" class="rounded-lg">
+        <img src="assets/images/interior/interior-2.jpg" class="rounded-lg">
+        <img src="assets/images/interior/image.png" class="rounded-lg">
+        <img src="assets/images/interior/IMAGE1.jpeg" class="rounded-lg">
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LOCATION ================= -->
+  <section id="location" class="py-16 bg-gray-50 text-center">
+    <h2 class="text-3xl font-bold mb-4">Visit Us</h2>
+    <p>Amyra Biryani House 2 </p>
+    <p>
+      <span style="font-size:24px;">📍</span> 
+  Ghatikia food court infront of OUTR COLLEGE
+  <p> Bhubneswar,Odisha</p>
+</p>
+    <p class="font-semibold mt-2">📞 +91 7326019496</p>
+    <p class="font-semibold mt-2">📞 +91 8112075113</p>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-dark text-white py-6 text-center">
+    © 2025 Amyra Biryani House 2. All Rights Reserved.
+  </footer>
+
+  <!-- INLINE JS -->
+  <script>
+    function toggleMenu(id) {
+      const section = document.getElementById(id);
+      section.style.display =
+        section.style.display === "block" ? "none" : "block";
+    }
+  </script>
+
+</body>
+</html>
